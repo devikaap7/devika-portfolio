@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Devika AP badge">
+  <rect width="64" height="64" rx="12" fill="#DF6D26"/>
+  <path d="M16 46V18h11.2c8.1 0 13 4.8 13 14s-4.9 14-13 14H16zm7-5.6h3.9c4 0 6.4-2.7 6.4-8.4s-2.4-8.4-6.4-8.4H23v16.8z" fill="#151515"/>
+  <circle cx="46.5" cy="41.5" r="4.8" fill="#CCF53B"/>
+</svg>
