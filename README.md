@@ -1,19 +1,13 @@
 # DEVIKA AP. — Personal Portfolio
 
-A static dark neo-editorial portfolio for **Devika AP** (Aspiring Data Analyst & 4th-year Integrated MSc in Data Science student), styled after the Figma Community template ([Personal Portfolio](https://www.figma.com/community/file/1390719703531463306/personal-portfolio)).
+Static neo-editorial personal portfolio for **Devika AP** (`https://devikaap7.github.io/devika-portfolio/`), using the **4-color Dark Lime & Burnt-Orange** design (`#151515`, `#EFECE5`, `#CCF53B`, `#DF6D26`) with a clean section order:
 
-4-color palette: Charcoal `#151515`, Cream `#EFECE5`, Burnt Orange `#DF6D26`, and Acid Lime `#CCF53B`. Zero build tools or backend required — ready for free static hosting on **GitHub Pages**, **Cloudflare Pages**, **Vercel**, **Netlify**, **GitLab Pages**, or **Surge.sh**.
+1. **Hero & `ABOUT MYSELF`** — Rounded portrait arch, concentric arcs, role highlights, and core stack strip.
+2. **Selected Projects (08)** — **Lexi** (multilingual Chrome side-panel AI chatbot in EN/HI/TA/ML), **EcoFinOps AI**, **CivicTrack** (live demo), **PaperLens Analyzer**, **DashCraft Studio** (live demo), **Elliptic++**, **Data Wrangling & Transformation**, and **Airport Management System**.
+3. **Capabilities, Skills & Bento** — Tabbed skills (`MongoDB`, `Cassandra`, `MySQL`, `SQL`, chart visualization, Excel/PivotTables, ML/GNNs, Agentic AI, Web), Profile Dossier, 5-step Workflow accordion, Education & Internship (`Amrita Vishwa Vidyapeetham`, `Futura Labs`, `Providence Girls High School`).
+4. **Research & Publications** — **Ongoing Research** (*Land Use and Land Cover Classification* on EuroSAT) and **Published Paper** (*Rbot Botnet Traffic Detection Using Multi-Stage Feature Selection and Machine Learning*, WcCST 2026, pp. 723–728).
+5. **Achievements & Credentials** — **2nd Place – Nitrostack**, **Nitrostack MCP Creator**, **British Airways Job Simulation**, **IPL Crunch ’26**, and **WcCST 2026**.
+6. **Marquee, Quick Message Composer & Rounded-Top Burnt-Orange Footer**.
 
-## Files Included
-
-- `index.html` — Burnt-orange badge header, hero portrait arch with concentric segmented arcs & vertical watermarks, expanded lime `ABOUT MYSELF` banner, dark skill strip, `PROFILE & STRENGTHS` section (snapshot stats, personal dossier, 4 focus pillars, categorized 10-skill matrix), lime `RECENT CREDENTIALS` showcase with flower doodles & filters, full-bleed lime marquee strip, Experience & Education cards, rounded-top burnt-orange footer, plus Contact & Credential detail modals.
-- `styles.css` — Full responsive design system with fine architectural gridlines, infinite marquee ticker, and `@media print` resume styling.
-- `script.js` — Vanilla JS for scroll spy, mobile menu, credential filters, modals, dynamic degree timeline bar, copy-email toast, and `mailto:` composer.
-- `assets/avatar-3d.jpg` — Stylized 3D character illustration framed inside the hero arch (swap with your own photo anytime).
-- `favicon.svg` & `.nojekyll` — Brand favicon and GitHub Pages static-serving marker.
-
-## Free GitHub Pages Deploy
-
-1. Create a public repo named `<your-username>.github.io`.
-2. Upload all contents of `portfolio/` (including `assets/`) to the repo root.
-3. Open **Settings → Pages → Deploy from a branch** → select `main` and `/ (root)` → **Save**.
+## Deploy on GitHub Pages
+Upload all contents of `portfolio/` (including `assets/`, `.nojekyll`, and `favicon.svg`) to your repository root and enable **Settings → Pages → Deploy from a branch (`main`, `/ (root)`)**.
